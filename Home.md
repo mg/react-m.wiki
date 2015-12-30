@@ -1,6 +1,7 @@
 Elements to implement
 - Input for security: <http://stackoverflow.com/questions/13822548/degrading-webkit-text-security>
 - Bottom panel: <https://dribbble.com/shots/2377269-tap-animation>
+
 Support code
 - Decorator to expose a function that can be used to get a safe z-index. Component requests it and then releases it.
 
