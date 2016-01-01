@@ -9,3 +9,6 @@ Projects to watch
 - <http://tleunen.github.io/react-mdl/#/>, <https://github.com/tleunen/react-mdl>
 - <http://berkeleytrue.github.io/react-material/>, <https://github.com/BerkeleyTrue/react-material>
 
+Remove CSS keyframe animations:
+- <http://nikogu.github.io/amo/>, <https://github.com/nikogu/amo>
+- <https://blog.andyet.com/2015/07/17/generating-css-keyframe-animations-with-javascript/>
