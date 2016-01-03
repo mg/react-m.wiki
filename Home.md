@@ -13,3 +13,6 @@ Projects to watch
 Remove CSS keyframe animations:
 - <http://nikogu.github.io/amo/>, <https://github.com/nikogu/amo>
 - <https://blog.andyet.com/2015/07/17/generating-css-keyframe-animations-with-javascript/>
+
+Memory leaks:
+- <https://github.com/samccone/drool>
