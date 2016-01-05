@@ -18,3 +18,6 @@ Remove CSS keyframe animations:
 
 Memory leaks:
 - <https://github.com/samccone/drool>
+
+Responsive layouts:
+- <https://github.com/d6u/react-container-query>
