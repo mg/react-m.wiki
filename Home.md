@@ -4,6 +4,7 @@ Elements to implement
 Support code
 - Decorator to expose a function that can be used to get a safe z-index. Component requests it and then releases it.
 - react-m-scrollkit: lib to do things on scroll, ex. <https://github.com/samccone/scrollin>
+- react-formstate: decorators to a) declare form state b) access form state; so input values and handlers don't have to be passed up and down component tree
 
 Projects to watch
 - <http://react-toolbox.com/>, <https://github.com/react-toolbox/react-toolbox>
