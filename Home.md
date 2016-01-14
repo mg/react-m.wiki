@@ -29,3 +29,6 @@ Responsive layouts:
 Theaming and styling
 - <https://github.com/markdalgleish/react-themeable>
 - <https://github.com/rofrischmann/react-look>
+
+Touch
+- <https://github.com/oliviertassinari/react-swipeable-views>
