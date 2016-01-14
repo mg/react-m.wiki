@@ -25,3 +25,7 @@ Memory leaks:
 
 Responsive layouts:
 - <https://github.com/d6u/react-container-query>
+
+Theaming and styling
+- <https://github.com/markdalgleish/react-themeable>
+- <https://github.com/rofrischmann/react-look>
