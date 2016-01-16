@@ -1,1 +1,2 @@
 - <http://www.materialup.com/posts/timeline-animation-with-security-code>
+- ![](https://cdn-images-1.medium.com/max/800/0*8bZtQdtgh4bwwWxN.png)
