@@ -1,2 +1,3 @@
 - <http://www.materialup.com/posts/timeline-animation-with-security-code>
 - ![](https://cdn-images-1.medium.com/max/800/0*8bZtQdtgh4bwwWxN.png)
+- Curtain menu <https://medium.com/@supjoey/the-curtain-menu-redesigning-drop-down-navigation-for-mobile-bd63b555a3df#.y9zq5liit>
