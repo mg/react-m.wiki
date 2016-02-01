@@ -12,6 +12,7 @@ Projects to watch
 - <http://berkeleytrue.github.io/react-material/>, <https://github.com/BerkeleyTrue/react-material>
 - <http://mlaursen.github.io/react-md/#/>, <https://github.com/mlaursen/react-md>
 - <http://www.material-ui.com/#/>, <https://github.com/callemall/material-ui>
+- <https://github.com/CosmicMind/Material>
 
 Animations:
 - <http://bouncejs.com/>
