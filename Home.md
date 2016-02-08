@@ -17,6 +17,7 @@ Projects to watch
 Animations:
 - <http://bouncejs.com/>
 - <https://github.com/dmvaldman/samsara>
+- <https://github.com/bendc/animateplus>
 
 Remove CSS keyframe animations:
 - <http://nikogu.github.io/amo/>, <https://github.com/nikogu/amo>
