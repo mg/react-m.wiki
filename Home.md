@@ -39,4 +39,5 @@ Touch
 Aria
 - <http://davidtheclark.com/modular-approach-to-interface-components/>
 
-Lists <https://github.com/bvaughn/react-virtualized>
+Lists 
+- <https://github.com/bvaughn/react-virtualized>
