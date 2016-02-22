@@ -35,3 +35,6 @@ Theaming and styling
 
 Touch
 - <https://github.com/oliviertassinari/react-swipeable-views>
+
+Aria
+- http://davidtheclark.com/modular-approach-to-interface-components/
