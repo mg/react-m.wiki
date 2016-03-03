@@ -13,6 +13,7 @@ Projects to watch
 - <http://mlaursen.github.io/react-md/#/>, <https://github.com/mlaursen/react-md>
 - <http://www.material-ui.com/#/>, <https://github.com/callemall/material-ui>
 - <https://github.com/CosmicMind/Material>
+- <http://jxnblk.com/rebass/>
 
 Animations:
 - <http://bouncejs.com/>
