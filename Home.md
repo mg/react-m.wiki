@@ -14,6 +14,7 @@ Projects to watch
 - <http://www.material-ui.com/#/>, <https://github.com/callemall/material-ui>
 - <https://github.com/CosmicMind/Material>
 - <http://jxnblk.com/rebass/>
+- <http://styleguide.pivotal.io/index.html>
 
 Animations:
 - <http://bouncejs.com/>
